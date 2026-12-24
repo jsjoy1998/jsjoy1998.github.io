@@ -1,0 +1,961 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91博士直聘官网_博士人才招聘平台_高层次人才求职</title>
+<meta name="description" content="91博士直聘官网面向博士及高层次人才提供高校、科研院所与企业研发岗位直聘服务，覆盖人才对接、职位发布、求职顾问与入职跟进。">
+<meta name="keywords" content="91博士直聘官网,博士人才招聘,高层次人才求职,高校教职招聘,科研院所招聘">
+<link rel="canonical" href="https://www.91boshi.example/">
+<meta property="og:title" content="91博士直聘官网">
+<meta property="og:description" content="博士及高层次人才直聘平台，连接高校、科研院所与研发企业。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91博士直聘官网",
+  "alternateName": "91博士直聘",
+  "url": "https://www.91boshi.example/",
+  "description": "面向博士及高层次人才的直聘平台，提供高校教职、科研院所与企业研发岗位的招聘服务。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "91博士直聘官网",
+  "url": "https://www.91boshi.example/",
+  "slogan": "让博士人才与优质岗位直连",
+  "foundingDate": "2016-03-18",
+  "areaServed": "CN"
+}
+</script>
+<style>
+:root{
+  --brand:#1f4b8e;
+  --brand-2:#2f6fc4;
+  --brand-3:#4f93e0;
+  --accent:#f0a23b;
+  --ink:#1b2330;
+  --muted:#5b6676;
+  --line:#dbe3ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --danger:#c2452f;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(24,52,96,.10);
+  --shadow-sm:0 4px 14px rgba(24,52,96,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.section{padding:clamp(2.4rem,6vw,4.6rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand-2);
+  background:#e8f0fb;border-radius:999px;padding:.28rem .85rem;margin-bottom:.7rem;font-weight:700;
+}
+.lead{color:var(--muted);max-width:62ch}
+
+/* 顶部栏 */
+.topbar{
+  background:linear-gradient(120deg,#14335f,#1f4b8e 45%,#2f6fc4);
+  color:#eaf2fd;font-size:.82rem;
+}
+.topbar .container{display:flex;gap:1rem;justify-content:space-between;align-items:center;padding:.45rem 0;flex-wrap:wrap}
+
+/* 导航 */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(140deg,var(--brand-3),var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;box-shadow:var(--shadow-sm);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:42px;align-items:center;justify-content:center;cursor:pointer;color:var(--brand);
+}
+.nav-toggle svg{width:22px;height:22px}
+.nav-menu{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-menu a{
+  display:block;padding:.5rem .85rem;border-radius:9px;color:var(--ink);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-menu a:hover,.nav-menu a.active{background:#e9f1fc;color:var(--brand)}
+.nav-cta{
+  margin-left:.5rem;background:var(--brand);color:#fff !important;border-radius:999px;padding:.55rem 1.1rem;
+  box-shadow:var(--shadow-sm);
+}
+.nav-cta:hover{background:var(--brand-2);color:#fff !important}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(79,147,224,.35),transparent 60%),
+    linear-gradient(160deg,#f7fbff,#e9f1fc 60%,#eef5ff);
+  border-bottom:1px solid var(--line);
+}
+.hero .container{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;padding:clamp(2.2rem,6vw,4rem) 0;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.32rem .9rem;font-size:.82rem;color:var(--muted);box-shadow:var(--shadow-sm);
+}
+.hero-badge b{color:var(--brand)}
+.hero h1 span{color:var(--brand-2)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.3rem 0 1.1rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,75,142,.28)}
+.btn-primary:hover{background:var(--brand-2);color:#fff;box-shadow:0 12px 26px rgba(47,111,196,.34)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#c6d8f0}
+.btn-ghost:hover{background:#eef5ff;color:var(--brand)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.4rem}
+.hero-stats div{min-width:110px}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand);letter-spacing:.5px}
+.hero-stats small{color:var(--muted);font-size:.82rem}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-tag{
+  position:absolute;left:14px;bottom:14px;background:rgba(20,51,95,.86);color:#eaf2fd;
+  padding:.5rem .9rem;border-radius:12px;font-size:.82rem;backdrop-filter:blur(4px);
+}
+
+/* 数据条 */
+.metrics{background:#fff;border-bottom:1px solid var(--line)}
+.metrics .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.5rem 0}
+.metric{text-align:center;padding:.6rem}
+.metric b{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand)}
+.metric span{color:var(--muted);font-size:.86rem}
+
+/* 通用卡片 */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
+.grid{display:grid;gap:1.1rem}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.cols-2{grid-template-columns:repeat(2,1fr)}
+.cols-4{grid-template-columns:repeat(4,1fr)}
+
+/* 服务 */
+.svc-card{padding:1.4rem;transition:transform .2s,box-shadow .2s,border-color .2s}
+.svc-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3f0}
+.svc-icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin-bottom:.9rem;
+  background:linear-gradient(140deg,#e6f0fd,#d3e5fb);color:var(--brand);font-weight:800;
+}
+.svc-card p{color:var(--muted);font-size:.94rem;margin-bottom:.7rem}
+.svc-list{list-style:none;padding:0;margin:0;font-size:.88rem;color:var(--muted)}
+.svc-list li{padding-left:1.05rem;position:relative}
+.svc-list li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--brand-3)}
+
+/* 岗位筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid #c6d8f0;background:#fff;color:var(--brand);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.chip:hover{background:#eef5ff}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;min-width:220px}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;font-size:.92rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-3);box-shadow:0 0 0 4px rgba(79,147,224,.16);outline:none}
+.filter-info{font-size:.86rem;color:var(--muted);margin-bottom:1rem}
+.job-card{padding:1.25rem;position:relative;transition:transform .2s,box-shadow .2s}
+.job-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.job-top{display:flex;justify-content:space-between;gap:.6rem;align-items:flex-start}
+.job-card h3{font-size:1.06rem;margin-bottom:.35rem}
+.job-org{color:var(--brand-2);font-size:.9rem;font-weight:600;margin-bottom:.5rem}
+.job-meta{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:.7rem}
+.tag{background:#eef5ff;color:var(--brand);border-radius:8px;padding:.16rem .6rem;font-size:.78rem;font-weight:600}
+.tag.warm{background:#fdf3e3;color:#a3691a}
+.job-salary{color:var(--danger);font-weight:800;font-size:.98rem;white-space:nowrap}
+.job-desc{color:var(--muted);font-size:.9rem;margin-bottom:.8rem}
+.job-actions{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.36rem .7rem;
+  font-size:.82rem;color:var(--muted);cursor:pointer;font-weight:600;transition:.18s;
+}
+.mini:hover{border-color:var(--brand-3);color:var(--brand);background:#f6faff}
+.mini.liked{border-color:#f2b8ab;background:#fff1ed;color:var(--danger)}
+.mini.saved{border-color:#b9dcc7;background:#eef9f3;color:var(--ok)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative;overflow:hidden}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  position:absolute;right:10px;top:-6px;font-size:3rem;font-weight:800;color:#e7effb;
+}
+.step h3{font-size:1rem;position:relative}
+.step p{color:var(--muted);font-size:.9rem;margin:0;position:relative}
+
+/* 资讯 */
+.news-card{padding:1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;transition:transform .2s,box-shadow .2s}
+.news-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.news-date{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.5px}
+.news-card h3{font-size:1.02rem;margin:0}
+.news-card p{color:var(--muted);font-size:.9rem;margin:0}
+.news-foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.news-foot .mini{border:none;padding:.2rem .4rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{flex:none;width:22px;height:22px;border-radius:50%;background:#eef5ff;color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:.9rem;transition:transform .2s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.92rem}
+.faq-a p{padding:0 1.15rem 1rem;margin:0}
+
+/* 表单 */
+.apply{background:linear-gradient(150deg,#173c6d,#1f4b8e 55%,#2a5fa8);color:#eaf2fd;border-radius:22px;padding:clamp(1.5rem,4vw,2.6rem)}
+.apply h2,.apply h3{color:#fff}
+.apply .lead{color:#c8dbf5}
+.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.2rem}
+.field{display:flex;flex-direction:column;gap:.35rem}
+.field label{font-size:.84rem;color:#cfe0f7;font-weight:600}
+.field input,.field select,.field textarea{
+  border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);color:#fff;
+  border-radius:10px;padding:.62rem .8rem;font-size:.92rem;font-family:inherit;
+}
+.field input::placeholder,.field textarea::placeholder{color:#b6cbe8}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(240,162,59,.22);background:rgba(255,255,255,.16)}
+.field select option{color:#1b2330}
+.full{grid-column:1/-1}
+.form-note{font-size:.82rem;color:#b6cbe8;margin-top:.8rem}
+.form-msg{margin-top:.9rem;font-size:.9rem;font-weight:700;color:#ffd89a;min-height:1.4em}
+
+/* 页脚 */
+.site-footer{background:#12243d;color:#b9c9de;padding:clamp(2rem,5vw,3rem) 0 1.2rem;margin-top:0}
+.site-footer a{color:#dbe8f8}
+.site-footer a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.88rem}
+.foot-grid li{margin-bottom:.4rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:rgba(19,40,68,.94);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;visibility:hidden;transition:.25s;z-index:80;box-shadow:var(--shadow);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+@media(max-width:1024px){
+  .hero .container{grid-template-columns:1fr}
+  .cols-3,.steps,.foot-grid{grid-template-columns:repeat(2,1fr)}
+  .cols-4,.metrics .grid{grid-template-columns:repeat(2,1fr)}
+  .nav-menu a{font-size:.9rem;padding:.45rem .6rem}
+}
+@media(max-width:768px){
+  .nav-toggle{display:flex}
+  .nav-menu{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 5vw 1rem;display:none;
+    box-shadow:0 14px 26px rgba(24,52,96,.12);
+  }
+  .nav-menu.open{display:flex}
+  .nav-menu a{padding:.7rem .6rem;border-radius:8px}
+  .nav-cta{margin:.5rem 0 0;text-align:center}
+  .site-header{position:sticky}
+  .cols-3,.cols-2,.cols-4,.steps,.foot-grid,.form-grid{grid-template-columns:1fr}
+  .metrics .grid{grid-template-columns:repeat(2,1fr)}
+  .hero-stats{gap:1rem}
+  .hero-stats div{min-width:calc(50% - 1rem)}
+  .job-top{flex-direction:column;align-items:flex-start}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>服务时间：工作日 09:00–18:00 ｜ 博士人才直聘通道全年开放</span>
+    <span>当前位置：全国 · 高校 / 科研院所 / 企业研发</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="91博士直聘官网 首页">
+      <span class="logo-mark">91</span>
+      <span>91博士直聘官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navMenu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#service">平台服务</a></li>
+        <li><a href="#jobs">直聘岗位</a></li>
+        <li><a href="#process">对接流程</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#apply">立即投递</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div>
+        <span class="hero-badge">2016 年至今 · 累计服务 <b>3.2 万名</b> 博士人才</span>
+        <h1 id="hero-title">91博士直聘官网：让<span>博士人才</span>与优质岗位直连</h1>
+        <p class="lead">91博士直聘官网专注博士及高层次人才招聘，连接高校院系、科研院所与产业研发团队。从职位发布、简历推荐到面试协调与入职跟进，平台以直聘方式缩短沟通链路，让每一次投递都有明确反馈。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#jobs">浏览直聘岗位</a>
+          <a class="btn btn-ghost" href="#service">了解平台服务</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3.2万+</b><small>注册博士人才</small></div>
+          <div><b>1,860</b><small>合作用人单位</small></div>
+          <div><b>92%</b><small>简历响应率</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1000&q=70" alt="博士人才在高校学术交流现场与招聘顾问沟通教职岗位信息" loading="lazy">
+        <figcaption class="hero-tag">高层次人才直聘 · 岗位信息透明可查</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section class="metrics" aria-label="平台核心数据">
+    <div class="container">
+      <div class="grid">
+        <div class="metric card" style="box-shadow:none;border:none;background:transparent"><b>486</b><span>合作高校与院系单位</span></div>
+        <div class="metric card" style="box-shadow:none;border:none;background:transparent"><b>312</b><span>科研院所与技术中心</span></div>
+        <div class="metric card" style="box-shadow:none;border:none;background:transparent"><b>1,062</b><span>企业研发与创新团队</span></div>
+        <div class="metric card" style="box-shadow:none;border:none;background:transparent"><b>21 天</b><span>平均岗位对接周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务 -->
+  <section class="section" id="service" aria-labelledby="svc-title">
+    <div class="container">
+      <span class="eyebrow">PLATFORM SERVICE</span>
+      <h2 id="svc-title">91博士直聘官网提供的四类核心服务</h2>
+      <p class="lead">围绕博士毕业求职、博士后出站、青年学者引才等真实场景，平台把招聘信息与对接服务拆分为可核验的环节，帮助求职者判断岗位匹配度，也帮助用人单位提高引才效率。</p>
+      <div class="grid cols-4" style="margin-top:1.6rem">
+        <article class="card svc-card">
+          <div class="svc-icon">荐</div>
+          <h3>精准岗位推荐</h3>
+          <p>依据研究方向、发表成果与地域意向，为博士人才推送匹配度较高的教职与研发岗位。</p>
+          <ul class="svc-list">
+            <li>研究方向标签匹配</li>
+            <li>求职意向多城市并行</li>
+            <li>推荐结果可随时调整</li>
+          </ul>
+        </article>
+        <article class="card svc-card">
+          <div class="svc-icon">直</div>
+          <h3>直聘沟通通道</h3>
+          <p>岗位由用人单位直接发布，薪资区间、聘期安排与考核要求均可在职位页查看，减少信息差。</p>
+          <ul class="svc-list">
+            <li>招聘负责人信息核验</li>
+            <li>面试时间在线协商</li>
+            <li>沟通记录留痕可回溯</li>
+          </ul>
+        </article>
+        <article class="card svc-card">
+          <div class="svc-icon">顾</div>
+          <h3>求职顾问支持</h3>
+          <p>顾问团队协助博士人才梳理履历亮点，针对高校教职与产业研发的不同评审侧重提供建议。</p>
+          <ul class="svc-list">
+            <li>简历结构优化建议</li>
+            <li>试讲与答辩准备提示</li>
+            <li>薪酬方案横向比较</li>
+          </ul>
+        </article>
+        <article class="card svc-card">
+          <div class="svc-icon">引</div>
+          <h3>高校引才专场</h3>
+          <p>联合院系与实验室定期举办线上引才专场，集中发布编制岗位、科研启动经费与住房政策。</p>
+          <ul class="svc-list">
+            <li>按学科分类的专场信息</li>
+            <li>政策文件公开查阅</li>
+            <li>专场岗位限时开放投递</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 岗位 -->
+  <section class="section" id="jobs" aria-labelledby="jobs-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <span class="eyebrow">LIVE POSITIONS</span>
+      <h2 id="jobs-title">正在直聘的博士岗位</h2>
+      <p class="lead">以下岗位均由合作单位在 91博士直聘官网直接发布。可使用分类标签与关键词进行筛选，快速定位符合研究方向的职位。</p>
+
+      <div class="filter-bar" style="margin-top:1.4rem">
+        <div class="search-box">
+          <label for="jobSearch" class="sr-only" style="position:absolute;left:-9999px">搜索岗位关键词</label>
+          <input id="jobSearch" type="search" placeholder="输入岗位、学科或单位关键词，例如：材料、人工智能" autocomplete="off">
+        </div>
+        <button class="chip" data-cat="全部" aria-pressed="true">全部岗位</button>
+        <button class="chip" data-cat="高校教职" aria-pressed="false">高校教职</button>
+        <button class="chip" data-cat="科研院所" aria-pressed="false">科研院所</button>
+        <button class="chip" data-cat="企业研发" aria-pressed="false">企业研发</button>
+        <button class="chip" data-cat="博士后" aria-pressed="false">博士后</button>
+      </div>
+      <p class="filter-info" id="filterInfo" aria-live="polite">共 6 个岗位，当前显示全部</p>
+
+      <div class="grid cols-3" id="jobList">
+        <article class="card job-card" data-cat="高校教职" data-keywords="材料 高分子 教授 教职 大学">
+          <div class="job-top">
+            <div>
+              <h3>材料科学与工程 · 副教授</h3>
+              <div class="job-org">华东某理工学院 材料学院</div>
+            </div>
+            <span class="job-salary">28–45 万</span>
+          </div>
+          <div class="job-meta">
+            <span class="tag">高校教职</span><span class="tag">青年引进</span><span class="tag warm">提供周转房</span>
+          </div>
+          <p class="job-desc">面向高分子与功能材料方向，要求博士学历及两年以上科研经历，承担本科教学与省级课题研究任务。</p>
+          <div class="job-actions">
+            <button class="mini like-btn" aria-pressed="false">♡ 感兴趣 <span class="like-num">126</span></button>
+            <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy-btn">复制岗位</button>
+          </div>
+        </article>
+
+        <article class="card job-card" data-cat="科研院所" data-keywords="人工智能 算法 研究院 智能 计算机">
+          <div class="job-top">
+            <div>
+              <h3>人工智能方向 · 助理研究员</h3>
+              <div class="job-org">华北某智能技术研究院</div>
+            </div>
+            <span class="job-salary">32–50 万</span>
+          </div>
+          <div class="job-meta">
+            <span class="tag">科研院所</span><span class="tag">大模型组</span><span class="tag warm">科研启动经费</span>
+          </div>
+          <p class="job-desc">参与大模型推理优化与多模态算法研究，具备顶会论文发表经历者优先，支持参与国家重点项目。</p>
+          <div class="job-actions">
+            <button class="mini like-btn" aria-pressed="false">♡ 感兴趣 <span class="like-num">208</span></button>
+            <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy-btn">复制岗位</button>
+          </div>
+        </article>
+
+        <article class="card job-card" data-cat="企业研发" data-keywords="生物医药 药学 研发 药物 企业">
+          <div class="job-top">
+            <div>
+              <h3>生物医药研发 · 高级研究员</h3>
+              <div class="job-org">华南某创新药研发企业</div>
+            </div>
+            <span class="job-salary">35–55 万</span>
+          </div>
+          <div class="job-meta">
+            <span class="tag">企业研发</span><span class="tag">创新药管线</span><span class="tag warm">股权激励</span>
+          </div>
+          <p class="job-desc">负责抗体药物早期发现的实验设计与团队协作，博士学历，具备细胞实验与数据分析经验。</p>
+          <div class="job-actions">
+            <button class="mini like-btn" aria-pressed="false">♡ 感兴趣 <span class="like-num">174</span></button>
+            <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy-btn">复制岗位</button>
+          </div>
+        </article>
+
+        <article class="card job-card" data-cat="博士后" data-keywords="博士后 新能源 电池 储能 材料">
+          <div class="job-top">
+            <div>
+              <h3>新能源储能材料 · 博士后</h3>
+              <div class="job-org">中部某高校新能源研究中心</div>
+            </div>
+            <span class="job-salary">24–36 万</span>
+          </div>
+          <div class="job-meta">
+            <span class="tag">博士后</span><span class="tag">储能材料</span><span class="tag warm">出站可转聘</span>
+          </div>
+          <p class="job-desc">研究固态电解质与电池界面稳定性，聘期两年，提供独立实验工位与联合培养机会。</p>
+          <div class="job-actions">
+            <button class="mini like-btn" aria-pressed="false">♡ 感兴趣 <span class="like-num">93</span></button>
+            <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy-btn">复制岗位</button>
+          </div>
+        </article>
+
+        <article class="card job-card" data-cat="高校教职" data-keywords="机械 制造 工程 讲师 高校">
+          <div class="job-top">
+            <div>
+              <h3>机械工程 · 讲师</h3>
+              <div class="job-org">西南某工科大学 机械学院</div>
+            </div>
+            <span class="job-salary">22–34 万</span>
+          </div>
+          <div class="job-meta">
+            <span class="tag">高校教职</span><span class="tag">智能制造</span><span class="tag warm">教学任务明确</span>
+          </div>
+          <p class="job-desc">承担智能装备方向课程教学与横向课题，接受海内外博士申请，聘期内提供科研配套支持。</p>
+          <div class="job-actions">
+            <button class="mini like-btn" aria-pressed="false">♡ 感兴趣 <span class="like-num">118</span></button>
+            <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy-btn">复制岗位</button>
+          </div>
+        </article>
+
+        <article class="card job-card" data-cat="企业研发" data-keywords="半导体 芯片 电子 设计 企业">
+          <div class="job-top">
+            <div>
+              <h3>半导体器件 · 研发工程师</h3>
+              <div class="job-org">华东某集成电路设计企业</div>
+            </div>
+            <span class="job-salary">38–60 万</span>
+          </div>
+          <div class="job-meta">
+            <span class="tag">企业研发</span><span class="tag">先进工艺</span><span class="tag warm">项目奖金</span>
+          </div>
+          <p class="job-desc">负责器件建模与工艺协同优化，需具备流片经验与仿真工具能力，博士学历优先录用。</p>
+          <div class="job-actions">
+            <button class="mini like-btn" aria-pressed="false">♡ 感兴趣 <span class="like-num">241</span></button>
+            <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy-btn">复制岗位</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section class="section" id="process" aria-labelledby="process-title">
+    <div class="container">
+      <span class="eyebrow">HOW IT WORKS</span>
+      <h2 id="process-title">在 91博士直聘官网完成一次求职的四个步骤</h2>
+      <p class="lead">平台把博士生求职中最费时的信息核验、时间协调提醒做好，把判断权交还给求职者本人。</p>
+      <div class="steps" style="margin-top:1.5rem">
+        <article class="step">
+          <h3>注册并完善档案</h3>
+          <p>填写教育经历、论文发表与研究方向，系统据此建立人才画像，用于后续岗位匹配。</p>
+        </article>
+        <article class="step">
+          <h3>筛选匹配岗位</h3>
+          <p>通过学科分类、地域意向与薪资区间筛选岗位，查看用人单位发布的招聘要求原文。</p>
+        </article>
+        <article class="step">
+          <h3>直聘沟通与面试</h3>
+          <p>与招聘负责人直接沟通面试安排，顾问可协助确认材料清单与试讲环节要求。</p>
+        </article>
+        <article class="step">
+          <h3>意向确认与入职</h3>
+          <p>确认薪酬、聘期与考核方案后进入入职流程，平台在关键节点提供提醒与回访。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="section" id="news" aria-labelledby="news-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <span class="eyebrow">INSIGHTS</span>
+      <h2 id="news-title">博士人才招聘动态与解读</h2>
+      <p class="lead">来自高校引才政策、科研评价改革与产业研发趋势的岗位观察，帮助博士人才更早发现机会。</p>
+      <div class="grid cols-3" style="margin-top:1.5rem">
+        <article class="card news-card">
+          <span class="news-date">2026 年 12 月 · 引才观察</span>
+          <h3>高校青年教职岗位的聘期结构正在变化</h3>
+          <p>多所院校将预聘期考核与教学工作量指标同步公布，博士人才在投递前可重点核对聘期节点与晋升路径。</p>
+          <div class="news-foot">
+            <button class="mini like-btn" aria-pressed="false">♡ 点赞 <span class="like-num">64</span></button>
+            <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card news-card">
+          <span class="news-date">2026 年 11 月 · 产业研发</span>
+          <h3>研发型企业对博士人才的评价侧重</h3>
+          <p>相较于论文数量，产业团队更关注问题定义能力与工程落地经验，投递研发岗位时可突出项目协作成果。</p>
+          <div class="news-foot">
+            <button class="mini like-btn" aria-pressed="false">♡ 点赞 <span class="like-num">88</span></button>
+            <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card news-card">
+          <span class="news-date">2026 年 10 月 · 求职建议</span>
+          <h3>博士求职季如何安排多城投递节奏</h3>
+          <p>建议把面试集中期与材料准备期分开规划，提前整理试讲材料与科研成果清单，减少临时赶场带来的损耗。</p>
+          <div class="news-foot">
+            <button class="mini like-btn" aria-pressed="false">♡ 点赞 <span class="like-num">57</span></button>
+            <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container" style="max-width:920px">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faq-title">关于博士直聘的常见问题</h2>
+      <p class="lead">以下问题来自平台顾问在对接过程中被高频问到的内容，点击即可展开查看解答。</p>
+
+      <div style="margin-top:1.3rem">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平台收取求职者费用吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>博士求职者使用岗位浏览、投递与顾问咨询功能不收取任何费用。所有岗位信息由用人单位在平台直接发布，请勿向任何个人账户转账。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在读博士可以提前投递岗位吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以。若预计毕业或出站时间在半年内，可在简历中标注预计时间，平台会把岗位要求中的入职时间与实际情况做匹配提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">高校教职岗位与博士后岗位如何选择？<span class="sign">+</span></button>
+          <div class="faq-a"><p>通常可结合研究方向成熟度与成果积累判断。教职岗位更看重教学与独立科研能力，博士后岗位则更侧重课题延续性，平台顾问可协助对比两类岗位的考核要求。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">投递后多久会有反馈？<span class="sign">+</span></button>
+          <div class="faq-a"><p>用人单位一般会在 5 个工作日内反馈简历初筛结果。若超过约定时间未收到回复，可通过岗位页的沟通入口向招聘负责人询问进度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何核实招聘单位的真实性？<span class="sign">+</span></button>
+          <div class="faq-a"><p>平台要求发布主体完成机构资质核验，岗位页会展示单位名称与招聘负责人信息。签约前请以用人单位官方渠道公布的联系方式为准进行二次确认。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 表单 -->
+  <section class="section" id="apply" aria-labelledby="apply-title">
+    <div class="container">
+      <div class="apply">
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#dbe8f8">JOIN US</span>
+        <h2 id="apply-title">提交求职意向，进入博士直聘通道</h2>
+        <p class="lead">填写基本信息后，平台顾问将在两个工作日内与您联系，协助匹配岗位并说明投递安排。</p>
+        <form id="applyForm" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="fname">姓名</label>
+              <input id="fname" name="name" type="text" placeholder="请填写真实姓名" required>
+            </div>
+            <div class="field">
+              <label for="fphone">手机号</label>
+              <input id="fphone" name="phone" type="tel" placeholder="用于接收进度提醒" required>
+            </div>
+            <div class="field">
+              <label for="ffield">研究领域</label>
+              <input id="ffield" name="field" type="text" placeholder="例如：材料科学、人工智能">
+            </div>
+            <div class="field">
+              <label for="fintent">求职意向</label>
+              <select id="fintent" name="intent">
+                <option>高校教职</option>
+                <option>科研院所</option>
+                <option>企业研发</option>
+                <option>博士后</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="fnote">补充说明</label>
+              <textarea id="fnote" name="note" rows="3" placeholder="可填写期望城市、可入职时间或重点关注单位"></textarea>
+            </div>
+          </div>
+          <div style="margin-top:1.1rem">
+            <button class="btn btn-primary" type="submit" style="background:#f0a23b;color:#1b2330;box-shadow:0 8px 20px rgba(240,162,59,.34)">提交意向</button>
+            <button class="btn btn-ghost" type="button" id="copyLink" style="background:transparent;color:#eaf2fd;border-color:rgba(255,255,255,.4)">复制本页链接</button>
+          </div>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          <p class="form-note">提交即表示同意平台为岗位匹配目的使用所填信息。本页为演示性质，提交结果仅在前端提示。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>91博士直聘官网</h3>
+        <p style="font-size:.88rem">专注博士及高层次人才直聘服务，连接高校院系、科研院所与产业研发团队，提供透明的岗位信息与顺畅的对接流程。</p>
+      </div>
+      <div>
+        <h3>快捷导航</h3>
+        <ul>
+          <li><a href="#service">平台服务</a></li>
+          <li><a href="#jobs">直聘岗位</a></li>
+          <li><a href="#process">对接流程</a></li>
+          <li><a href="#news">行业资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>求职支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#apply">提交求职意向</a></li>
+          <li><a href="#jobs">岗位筛选工具</a></li>
+          <li><a href="#service">顾问咨询说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>服务热线：400-000-0000</li>
+          <li>邮箱：service@91boshi.example</li>
+          <li>工作时间：工作日 09:00–18:00</li>
+          <li>覆盖区域：全国</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91博士直聘官网 · 博士人才招聘平台</span>
+      <span>面向高层次人才的直聘服务，岗位信息以用人单位发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('navMenu');
+  toggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ menu.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 岗位筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#jobList .job-card'));
+  var search = document.getElementById('jobSearch');
+  var filterInfo = document.getElementById('filterInfo');
+  var activeCat = '全部';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === '全部') || (card.dataset.cat === activeCat);
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var visible = catOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var empty = document.getElementById('emptyTip');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'emptyTip';
+        empty.className = 'empty';
+        empty.textContent = '未找到匹配的岗位，请尝试更换学科关键词或切换分类标签。';
+        document.getElementById('jobList').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    var parts = [];
+    parts.push('共 ' + cards.length + ' 个岗位');
+    parts.push('当前显示 ' + shown + ' 个');
+    if(activeCat !== '全部') parts.push('分类：' + activeCat);
+    if(q) parts.push('关键词：' + search.value.trim());
+    filterInfo.textContent = parts.join('，');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeCat = chip.dataset.cat;
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      e.preventDefault();
+      var numEl = likeBtn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = likeBtn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        numEl.textContent = n - 1;
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('liked');
+        likeBtn.innerHTML = '♡ ' + (likeBtn.dataset.label || '感兴趣') + ' <span class="like-num">' + (n-1) + '</span>';
+      }else{
+        numEl.textContent = n + 1;
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('liked');
+        likeBtn.innerHTML = '♥ ' + (likeBtn.dataset.label || '感兴趣') + ' <span class="like-num">' + (n+1) + '</span>';
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      e.preventDefault();
+      var on = saveBtn.getAttribute('aria-pressed') === 'true';
+      saveBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      saveBtn.classList.toggle('saved', !on);
+      saveBtn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏该岗位' : '已收藏该岗位，可在意向列表中查看');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      e.preventDefault();
+      var card = copyBtn.closest('.job-card');
+      var title = card ? card.querySelector('h3').textContent : '91博士直聘官网岗位';
+      var link = location.href.split('#')[0] + '#jobs';
+      var text = title + ' - ' + link;
+      copyText(text).then(function(){
+        showToast('已复制岗位链接与名称');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }
+  });
+
+  /* 纠正点赞按钮默认标签 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var label = btn.textContent.indexOf('点赞') !== -1 ? '点赞' : '感兴趣';
+    var n = parseInt(btn.querySelector('.like-num').textContent, 10);
+    btn.dataset.label = label;
+    btn.setAttribute('aria-pressed','false');
+  });
+
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制本页链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    copyText(location.href).then(function(){
+      showToast('本页链接已复制，欢迎分享给同行');
+    }).catch(function(){
+      showToast('复制失败，请手动复制地址栏链接');
+    });
+  });
+
+  /* 表单提交前端反馈 */
+  var form = document.getElementById('applyForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fname').value.trim();
+    var phone = document.getElementById('fphone').value.trim();
+    if(!name || !phone){
+      msg.textContent = '请先填写姓名与手机号，便于顾问与您联系。';
+      return;
+    }
+    if(!/^1[0-9]{10}$/.test(phone)){
+      msg.textContent = '手机号格式有误，请填写 11 位大陆手机号。';
+      return;
+    }
+    msg.textContent = '提交成功：' + name + '，平台顾问将在两个工作日内与您联系。';
+    form.reset();
+  });
+})();
+</script>
+</body>
+</html>
