@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>不良人研究所_国漫角色考据_动画设定解析</title>
+<meta name="description" content="不良人研究所专注《画江湖之不良人》角色考据、门派设定与剧情解析，提供人物档案、事件年表与周边收藏资讯，助力国漫爱好者深度品读江湖。">
+<meta name="keywords" content="不良人研究所,不良人角色考据,动画设定解析,画江湖之不良人">
+<meta name="author" content="不良人研究所">
+<meta property="og:title" content="不良人研究所_国漫角色考据_动画设定解析">
+<meta property="og:description" content="从角色档案到门派脉络，不良人研究所带你逐帧品读《画江湖之不良人》的江湖世界。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "不良人研究所",
+  "description": "专注于国漫《画江湖之不良人》角色考据、门派设定与剧情解析的内容机构。",
+  "url": "https://example.com",
+  "foundingDate": "2019-03-11",
+  "sameAs": ["https://example.com/weibo", "https://example.com/bilibili"],
+  "address": {"@type":"PostalAddress","addressCountry":"CN","addressLocality":"杭州"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "不良人研究所官网",
+  "url": "https://example.com",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1b2136;
+  --ink-2:#2b3450;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --brand:#3d5afe;
+  --brand-deep:#2438b8;
+  --accent:#e0475b;
+  --gold:#c9a227;
+  --muted:#5d6884;
+  --line:rgba(27,33,54,.12);
+  --shadow:0 10px 30px rgba(27,33,54,.09);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:76px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.3;margin:0 0 .5em;letter-spacing:.01em;}
+h2{font-size:clamp(1.45rem,1.6vw + 1rem,2.1rem);}
+h3{font-size:clamp(1.1rem,1vw + .85rem,1.35rem);}
+p{margin:0 0 1em;}
+.container{width:min(1160px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,246,251,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--ink);}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(61,90,254,.35);
+}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;}
+nav a{font-size:.95rem;color:var(--ink-2);padding:.35rem .1rem;border-bottom:2px solid transparent;transition:.25s;}
+nav a:hover,nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);outline:none;}
+.nav-actions{display:flex;align-items:center;gap:.7rem;}
+.search-box{display:flex;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.3rem .7rem;box-shadow:0 3px 10px rgba(27,33,54,.05);}
+.search-box input{
+  border:none;background:transparent;outline:none;width:9.5rem;font-size:.9rem;color:var(--ink);font-family:inherit;padding:.2rem .3rem;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.28rem .8rem;font-size:.82rem;cursor:pointer;font-family:inherit;transition:.25s;
+}
+.search-box button:hover{background:var(--brand-deep);}
+.burger{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  width:44px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.3s;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,6vw,5rem);
+  background:
+    radial-gradient(1200px 500px at 15% -10%,rgba(61,90,254,.18),transparent 60%),
+    radial-gradient(900px 480px at 95% 0%,rgba(224,71,91,.14),transparent 62%),
+    linear-gradient(180deg,#eef1f9,#f4f6fb);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-deep);background:rgba(61,90,254,.1);border:1px solid rgba(61,90,254,.22);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.9rem,3.4vw + 1rem,3.2rem);margin-bottom:.55em;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:clamp(1rem,.4vw + .9rem,1.16rem);color:var(--muted);max-width:38em;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.5rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:.25s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(61,90,254,.32);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);outline:none;}
+.btn-ghost{background:var(--card);color:var(--ink);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand);outline:none;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2.2rem;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.85rem 1rem;box-shadow:var(--shadow);}
+.stat b{display:block;font-size:clamp(1.15rem,1.4vw + .8rem,1.6rem);color:var(--brand-deep);}
+.stat span{font-size:.8rem;color:var(--muted);}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:22px;box-shadow:0 22px 50px rgba(27,33,54,.22);border:1px solid rgba(255,255,255,.7);}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-14px;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);max-width:15rem;
+}
+.hero-badge b{color:var(--accent);}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0;}
+.section-head{max-width:46em;margin-bottom:2rem;}
+.section-head p{color:var(--muted);}
+.section-tag{font-size:.78rem;letter-spacing:.18em;color:var(--brand);font-weight:700;text-transform:uppercase;display:block;margin-bottom:.5rem;}
+
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.42rem 1.05rem;
+  font-size:.86rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.25s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 8px 18px rgba(61,90,254,.28);}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(clamp(240px,26vw,300px),1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+  box-shadow:0 4px 14px rgba(27,33,54,.06);
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 18px 38px rgba(27,33,54,.16);border-color:rgba(61,90,254,.35);}
+.card-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e6eaf5;}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,33,54,.82);color:#fff;font-size:.74rem;
+  padding:.2rem .68rem;border-radius:999px;letter-spacing:.06em;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.08rem;}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.75rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted);}
+.like-btn{
+  border:1px solid var(--line);background:transparent;border-radius:999px;padding:.22rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-2);font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;transition:.25s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:rgba(224,71,91,.1);border-color:var(--accent);color:var(--accent);font-weight:600;}
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem;}
+
+/* timeline */
+.timeline{position:relative;display:grid;gap:1.4rem;padding-left:1.6rem;}
+.timeline::before{content:"";position:absolute;left:.34rem;top:.5rem;bottom:.5rem;width:2px;background:linear-gradient(180deg,var(--brand),rgba(61,90,254,.15));}
+.tl-item{position:relative;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand);box-shadow:0 0 0 4px rgba(61,90,254,.12);
+}
+.tl-item h3{font-size:1.02rem;margin-bottom:.2rem;}
+.tl-item .year{font-size:.78rem;color:var(--brand-deep);font-weight:700;letter-spacing:.08em;}
+.tl-item p{font-size:.92rem;color:var(--muted);margin:0;}
+
+/* two-column detail */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,3rem);align-items:center;}
+.split img{border-radius:20px;box-shadow:var(--shadow);}
+.pillar-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.85rem;}
+.pillar-list li{display:flex;gap:.8rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2);}
+.pillar-list .dot{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:rgba(61,90,254,.12);color:var(--brand-deep);
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+
+.quote-band{
+  background:linear-gradient(135deg,var(--ink),var(--ink-2));
+  color:#eef1f9;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  box-shadow:0 22px 46px rgba(27,33,54,.26);
+}
+.quote-band h2{color:#fff;}
+.quote-band p{color:rgba(238,241,249,.82);max-width:52em;}
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;margin-top:1.8rem;}
+.quote-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:1.05rem 1.15rem;transition:.3s;}
+.quote-card:hover{background:rgba(255,255,255,.13);transform:translateY(-4px);}
+.quote-card b{display:block;color:#ffd.}
+.quote-card span{font-size:.84rem;color:rgba(238,241,249,.7);}
+.quote-card p{font-size:.9rem;margin:.5rem 0 0;color:rgba(238,241,249,.85);}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:60em;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.25s;}
+.faq-item.open{border-color:rgba(61,90,254,.4);box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:1rem 1.2rem;font-size:1rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .icon{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:rgba(61,90,254,.1);color:var(--brand-deep);display:grid;place-items:center;font-size:.85rem;transition:transform .3s;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;}
+.faq-a p{font-size:.92rem;color:var(--muted);padding-bottom:1.05rem;margin:0;}
+
+/* join */
+.join{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;}
+.join-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(1.3rem,3vw,2.1rem);box-shadow:var(--shadow);}
+.join-card label{display:block;font-size:.85rem;color:var(--muted);margin:.9rem 0 .35rem;font-weight:600;}
+.join-card input,.join-card select,.join-card textarea{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:12px;font-family:inherit;font-size:.92rem;
+  background:var(--paper);color:var(--ink);transition:.25s;
+}
+.join-card input:focus,.join-card select:focus,.join-card textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(61,90,254,.15);background:#fff;}
+.form-note{font-size:.8rem;color:var(--muted);margin-top:.8rem;}
+.form-msg{font-size:.88rem;color:var(--accent);margin-top:.6rem;min-height:1.3em;}
+
+/* footer */
+.site-footer{background:var(--ink);color:rgba(238,241,249,.78);padding:clamp(2.4rem,5vw,3.4rem) 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;align-items:center;}
+.footer-brand{display:flex;align-items:center;gap:.6rem;font-weight:700;color:#fff;font-size:1.05rem;margin-bottom:.7rem;}
+.footer-brand .logo-mark{box-shadow:none;}
+
+/* utilities */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 12px 26px rgba(61,90,254,.4);opacity:0;pointer-events:none;transform:translateY(12px);transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;box-shadow:0 14px 30px rgba(27,33,54,.35);
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-visual{order:-1;}
+  .split,.join{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:flex;}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:rgba(244,246,251,.98);
+    border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .35s ease;
+    box-shadow:0 16px 30px rgba(27,33,54,.1);
+  }
+  nav.open{max-height:22rem;}
+  nav ul{flex-direction:column;gap:0;padding:.4rem 4vw 1rem;}
+  nav li a{display:block;padding:.8rem .2rem;border-bottom:1px solid var(--line);border-bottom-width:1px;}
+  nav li:last-child a{border-bottom:none;}
+  .search-box input{width:6.5rem;}
+  .burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .burger.open span:nth-child(2){opacity:0;}
+  .burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem;}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem;}
+  .timeline{padding-left:1.3rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="不良人研究所首页">
+      <span class="logo-mark" aria-hidden="true">不</span>
+      <span>不良人研究所</span>
+    </a>
+
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#archive">角色档案</a></li>
+        <li><a href="#timeline">事件年表</a></li>
+        <li><a href="#method">考据方法</a></li>
+        <li><a href="#voices">江湖口碑</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入研究所</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <form class="search-box" role="search" id="searchForm" onsubmit="return false;">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">检索角色档案</label>
+        <input id="searchInput" type="search" placeholder="检索角色 / 门派" autocomplete="off">
+        <button type="submit">检索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">国漫角色考据 · 设定解析</span>
+        <h1>不良人研究所：把《画江湖之不良人》的江湖拆开来看</h1>
+        <p class="lead">从人物出身、武学脉络到门派势力消长，不良人研究所用逐帧考据的方式，整理出一套可检索、可追溯的角色档案与事件年表，让每一次重看都能发现新的细节。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#archive">进入角色档案库</a>
+          <a class="btn btn-ghost" href="#method">了解考据方法</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>218</b><span>在编角色档案</span></div>
+          <div class="stat"><b>46</b><span>势力与门派条目</span></div>
+          <div class="stat"><b>7 季</b><span>剧情逐集标注</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1531988042231-d39a9cc12a9a?auto=format&fit=crop&w=900&q=70" alt="水墨风格的东方山峦与夜色，呼应画江湖之不良人的江湖意境" loading="eager" width="900" height="640">
+        <div class="hero-badge"><b>本月更新</b> 新增十二位角色武学谱系与出场时间线标注</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="archive">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Character Archive</span>
+        <h2>角色档案：按门派与身份分类检索</h2>
+        <p>不良人研究所将角色按照阵营、武学层级与出场阶段进行交叉归类，方便研究者快速定位。点击标签即可筛选，也可在上方搜索框输入名字或门派关键词。</p>
+      </div>
+
+      <div class="filters" id="chipRow" role="group" aria-label="档案筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部档案</button>
+        <button class="chip" data-filter="朝廷" aria-pressed="false">朝廷要员</button>
+        <button class="chip" data-filter="隐世" aria-pressed="false">隐世高手</button>
+        <button class="chip" data-filter="江湖" aria-pressed="false">江湖游侠</button>
+        <button class="chip" data-filter="玄门" aria-pressed="false">玄门弟子</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="朝廷" data-key="不良帅 李星云 幻音坊">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=640&q=70" alt="夜色中的古建筑剪影，对应不良人中不良帅统御的暗部组织意象" loading="lazy" width="640" height="400">
+            <span class="card-tag">朝廷</span>
+          </div>
+          <div class="card-body">
+            <h3>不良帅组织脉络考</h3>
+            <p>梳理不良人这一暗部机构的职级设定、成员更替与情报网络，解读其与朝局的隐秘互动。</p>
+            <div class="card-meta">
+              <span>档案编号 A-014</span>
+              <button class="like-btn" type="button" data-likes="128">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="隐世" data-key="隐世高手 候府 万毒窟">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="星空下的山脊线，象征剑庐弟子与隐世高手的修行之地" loading="lazy" width="640" height="400">
+            <span class="card-tag">隐世</span>
+          </div>
+          <div class="card-body">
+            <h3>剑庐一脉的独立抉择</h3>
+            <p>从剑庐弟子的师承关系入手，对比其立场摇摆背后的动因，并标注关键出场节点。</p>
+            <div class="card-meta">
+              <span>档案编号 A-031</span>
+              <button class="like-btn" type="button" data-likes="96">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="江湖" data-key="江湖游侠 幻音坊 通文馆">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516414447565-b14be0adf13e?auto=format&fit=crop&w=640&q=70" alt="街市中行色匆匆的行人，对应画江湖之不良人中的市井江湖" loading="lazy" width="640" height="400">
+            <span class="card-tag">江湖</span>
+          </div>
+          <div class="card-body">
+            <h3>通文馆与幻音坊的势力对位</h3>
+            <p>以势力图为线索，还原两大机构的组织架构、人才储备及在多方博弈中的角色定位。</p>
+            <div class="card-meta">
+              <span>档案编号 A-052</span>
+              <button class="like-btn" type="button" data-likes="143">♡ <span>143</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="玄门" data-key="玄门 万毒窟 蚩梦 毒术">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=70" alt="雾气缭绕的林间小径，呼应万毒窟的隐秘氛围" loading="lazy" width="640" height="400">
+            <span class="card-tag">玄门</span>
+          </div>
+          <div class="card-body">
+            <h3>苗疆毒术体系解读</h3>
+            <p>拆解万毒窟的虫术、药引与解毒逻辑，说明其武学体系与中原内功的差异所在。</p>
+            <div class="card-meta">
+              <span>档案编号 A-067</span>
+              <button class="like-btn" type="button" data-likes="112">♡ <span>112</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="朝廷" data-key="公主 朝堂 权谋">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=640&q=70" alt="宫殿回廊的纵深光影，对应朝堂权谋的叙事场景" loading="lazy" width="640" height="400">
+            <span class="card-tag">朝廷</span>
+          </div>
+          <div class="card-body">
+            <h3>朝堂线权谋事件复盘</h3>
+            <p>以时间顺序复盘朝堂线的关键转折，标注每处伏笔与回收位置，便于对照观看。</p>
+            <div class="card-meta">
+              <span>档案编号 A-088</span>
+              <button class="like-btn" type="button" data-likes="77">♡ <span>77</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="江湖" data-key="江湖 医家 灵主 游侠">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=640&q=70" alt="晨雾中的水面与远山，对应江湖游侠行旅的意象" loading="lazy" width="640" height="400">
+            <span class="card-tag">江湖</span>
+          </div>
+          <div class="card-body">
+            <h3>游侠阵营的行动准则</h3>
+            <p>归纳游侠群体在剧情中的行为逻辑，从师门戒律、人情债务两个维度展开对照分析。</p>
+            <div class="card-meta">
+              <span>档案编号 A-103</span>
+              <button class="like-btn" type="button" data-likes="64">♡ <span>64</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配到相关档案，试试「不良帅」「幻音坊」或「万毒窟」等关键词。</p>
+    </div>
+  </section>
+
+  <section id="timeline" style="background:linear-gradient(180deg,#ffffff,#f0f3fa);border-block:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Timeline</span>
+        <h2>事件年表：把剧情时间轴拉直来看</h2>
+        <p>不良人研究所依据剧集顺序与回忆片段，整理出七季以来的主要事件节点。以下条目均已标注出处集数与出场角色，可作为二次考据的索引。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="year">第一卷</span>
+          <h3>旧朝倾覆与暗部重新启动</h3>
+          <p>机构内部完成一次权力交接，多名旧部退居幕后，新的执令者开始布设长线布局，为后续江湖势力的重新洗牌埋下伏笔。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">第二卷</span>
+          <h3>剑庐下山与三方初遇</h3>
+          <p>剑庐弟子离开山门进入市井，与朝廷要员、江湖门派首次正面接触，三方关系在试探与误会中逐渐成形。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">第三卷</span>
+          <h3>苗疆毒术入局</h3>
+          <p>万毒窟相关人物登场，虫术与药引体系首次完整展示，中原武学与边地奇术的碰撞成为本阶段叙事重心。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">第四卷</span>
+          <h3>势力对位与情报战</h3>
+          <p>两大机构由暗斗转为明争，情报传递、身份伪装与反间手段被集中呈现，多条线索在此交汇。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">后续篇章</span>
+          <h3>传承、抉择与最终对手</h3>
+          <p>角色成长线逐步收束，早期埋下的师承纠葛与人情债务陆续回收，故事重心由纷争转向每个人的选择。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="container split">
+      <div>
+        <span class="section-tag">Methodology</span>
+        <h2>考据方法：我们如何给一条设定下判断</h2>
+        <p>不良人研究所的每一条档案都会标注可信等级。我们坚持区分「画面明示」「台词暗示」与「合理推断」三类信息，避免把推论当作既有设定传播。</p>
+        <ul class="pillar-list">
+          <li><span class="dot">1</span><span><strong>画面优先</strong>：以动画正片中可见的服饰、兵器、招式起手为准，逐帧截图入库。</span></li>
+          <li><span class="dot">2</span><span><strong>台词交叉</strong>：同一设定在不同角色口中出现时，标注一致与矛盾两处信息。</span></li>
+          <li><span class="dot">3</span><span><strong>时序校验</strong>：回忆片段单独标注时间锚点，避免与主线事件顺序混淆。</span></li>
+          <li><span class="dot">4</span><span><strong>公开修订</strong>：档案版本号可追溯，修订理由一并公示，欢迎读者指正。</span></li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=70" alt="摊开的笔记与笔，象征不良人研究所逐帧考据的工作方式" loading="lazy" width="800" height="560">
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="container">
+      <div class="quote-band">
+        <span class="section-tag" style="color:#8fa2ff;">Community</span>
+        <h2>江湖口碑：来自考据爱好者的反馈</h2>
+        <p>每一条档案在发布后都会收到读者的校对意见。以下评价来自长期参与内容共建的成员，他们既是观众，也是研究伙伴。</p>
+        <div class="quote-grid">
+          <div class="quote-card">
+            <span>阿岩 · 档案校对员</span>
+            <p>「角色武学的起手式标注得很细，对照剧集看一遍就知道招式变化的来龙去脉。」</p>
+          </div>
+          <div class="quote-card">
+            <span>苏白 · 剧情研究员</span>
+            <p>「事件年表把回忆片段的时间锚点单列出来，这一点确实省了不少反复确认的功夫。」</p>
+          </div>
+          <div class="quote-card">
+            <span>汤圆 · 新入坑观众</span>
+            <p>「按门派筛选特别方便，刚入坑时靠它理清了几个主要机构的来历和关系。」</p>
+          </div>
+          <div class="quote-card">
+            <span>陈七 · 设定收集者</span>
+            <p>「档案编号和版本号可追溯，修订记录公开，讨论时能直接对上同一份材料。」</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:linear-gradient(180deg,#f4f6fb,#ffffff);border-block:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2>常见疑问</h2>
+        <p>关于不良人研究所的档案收录范围、更新节奏与内容使用方式，这里集中回答读者最常提出的问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">档案里的内容依据是什么？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>主要依据动画正片画面、公开播出的台词与官方发布的基础资料。凡属推断内容，均会标注「合理推断」并说明依据来源，区别于画面明示的设定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新集播出后多久更新档案？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>通常在剧集播出后三至五个工作日内完成首轮收录，先更新人物出场与招式信息，再补充事件年表与势力关系的变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以引用档案中的整理内容吗？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>欢迎在注明来源与档案编号的前提下引用，用于剧评、二次创作说明或设定讨论。若需要批量使用，建议通过页面联系方式与我们说明用途。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现档案有误该怎么反馈？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可在对应档案的评论区留言，或通过下方的加入研究所表单提交校对意见，附上集数与时间点会大幅提高处理效率。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">研究所是否接受外部投稿？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>长期开放角色短评与场景细节类投稿。投稿内容会经过校对流程，确认与既有档案不冲突后上线，并保留作者署名。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container join">
+      <div>
+        <span class="section-tag">Join Us</span>
+        <h2>加入不良人研究所</h2>
+        <p>无论你是逐帧党、设定控，还是刚入坑的新观众，都可以在这里找到位置。写下你的研究方向，我们会在三个工作日内回复，并分配对应板块的校对任务。</p>
+        <ul class="pillar-list">
+          <li><span class="dot">A</span><span>角色校对小组成员，负责武学与出场标注</span></li>
+          <li><span class="dot">B</span><span>年表整理小组，负责时间锚点核对</span></li>
+          <li><span class="dot">C</span><span>短评撰写小组，负责场景细节解读</span></li>
+        </ul>
+      </div>
+      <div class="join-card">
+        <h3>投稿与加入表单</h3>
+        <label for="jName">称呼</label>
+        <input id="jName" type="text" placeholder="请输入你的名字或昵称">
+        <label for="jRole">意向方向</label>
+        <select id="jRole">
+          <option>角色校对</option>
+          <option>年表整理</option>
+          <option>短评撰写</option>
+          <option>其他支援</option>
+        </select>
+        <label for="jText">研究方向说明</label>
+        <textarea id="jText" rows="3" placeholder="例如：想整理苗疆毒术的招式谱系"></textarea>
+        <button class="btn btn-primary" type="button" id="joinBtn" style="margin-top:1.1rem;">提交申请</button>
+        <p class="form-note">提交后我们将通过邮箱与你联系，信息仅用于本次加入流程。</p>
+        <p class="form-msg" id="joinMsg"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-mark" aria-hidden="true">不</span>不良人研究所</div>
+        <p style="font-size:.9rem;">专注于《画江湖之不良人》的角色考据、门派设定与剧情解析，以可追溯的档案方式记录江湖细节。</p>
+      </div>
+      <div>
+        <h3>内容板块</h3>
+        <ul>
+          <li><a href="#archive">角色档案</a></li>
+          <li><a href="#timeline">事件年表</a></li>
+          <li><a href="#method">考据方法</a></li>
+          <li><a href="#voices">江湖口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">加入研究所</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更新节奏</h3>
+        <ul>
+          <li>每周三 档案增补</li>
+          <li>每周六 年表校对</li>
+          <li>每月末 修订公示</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 不良人研究所 · 不良人角色考据与动画设定解析</span>
+      <span>内容仅供爱好者交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipRow .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || card.dataset.cat === activeFilter;
+      var kwOk = !kw || (card.dataset.key + ' ' + card.textContent).toLowerCase().indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按「' + searchInput.value.trim() + '」检索角色档案');
+    }
+  });
+
+  /* 点赞状态与数字变化 */
+  Array.prototype.slice.call(document.querySelectorAll('.like-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10) || 0;
+      var num = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      var val = liked ? base + 1 : base;
+      num.textContent = val;
+      btn.innerHTML = (liked ? '♥ ' : '♡ ') + '<span>' + val + '</span>';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 20) + 'px' : '0px';
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 加入表单反馈 */
+  var joinBtn = document.getElementById('joinBtn');
+  var joinMsg = document.getElementById('joinMsg');
+  joinBtn.addEventListener('click', function(){
+    var name = document.getElementById('jName').value.trim();
+    var text = document.getElementById('jText').value.trim();
+    if(!name){
+      joinMsg.style.color = '#e0475b';
+      joinMsg.textContent = '请先填写你的称呼，方便我们回复。';
+      return;
+    }
+    if(text.length < 6){
+      joinMsg.style.color = '#e0475b';
+      joinMsg.textContent = '研究方向说明请再具体一些，至少六个字。';
+      return;
+    }
+    joinMsg.style.color = '#2438b8';
+    joinMsg.textContent = '已收到「' + name + '」的申请，我们将在三个工作日内回复。';
+    showToast('申请已提交，感谢参与不良人研究所');
+    document.getElementById('jText').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
